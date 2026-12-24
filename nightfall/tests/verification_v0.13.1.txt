@@ -1,0 +1,23 @@
+Nightfall Regalia v0.13.1 検証
+ForgeGradle build: SUCCESS (reobfuscated JAR)
+Forge GameTestServer (actual dev Forge 47.4.0): All 4 required tests passed.
+  fifthSlot: chest retained, shift-click, binding curse, NBT save/load, invalid item rejection.
+  shroud: threshold and delayed invisibility, attack and cooldown.
+  durabilityProtectionAndDrop: armor, Protection IV, Mending, death drop.
+  creativeSlotPosition: actual Slot coordinates altered within transformed Forge runtime, original slot unchanged.
+CreativeSlotWrapperTest: actual Minecraft SlotWrapper constructor and position verified without client window.
+  PASS official fields x, y; PASS production SRG fields f_40220_, f_40221_.
+  No CreativeInventoryMixin or ModifyArgs annotation in built JAR.
+PASS: 200 stock ModelPart poses, all 3 arm rotations fixed to body; shoulder pivot preserved.
+Actual GeckoLib 4.4.9 decoded 4 mirrored fastening cubes and empty head anchor (no old hood or cloth strip cubes).
+Actual GeckoLib 4.4.9 geometry/animation decoding passed: 118 baked cubes; test animation resolved.
+PASS: hood 60 vertices, 49 quads; connected manifold and valid normals.
+PASS: 1243 vertices, 1166 connected quads, 780 weighted vertices; one boundary loop, no side slits; fixed front opening and shoulders; rear hem 14.25 px back / 6.31 px up; 500 valid frames.
+PASS: rest 0.0°, walk 15.2°, sprint 28.4°, jump 11.2°, apex 10.1°, landing 11.2°, high fall 18.2°; smooth settling.
+PASS: idle -2.2°, walk -18.4°, sprint -40.2°, fall -24.2°, stopped -2.2°; 30 joints, leg envelope, independent state, strength and finite angles
+  #22 = Utf8               m_6973_(Lnet/minecraft/world/entity/LivingEntity;FFFFF)V
+          method=["setupAnim(Lnet/minecraft/world/entity/LivingEntity;FFFFF)V","m_6973_(Lnet/minecraft/world/entity/LivingEntity;FFFFF)V"]
+PASS: all v0.13 assets and recipes identical; required mixins, recipes, manifest, version, CRC validated.
+PASS: reobfuscated JAR contains verified production SRG mixin descriptors.
+
+実際のクライアント画面、ユーザーのForge 47.4.29・他MODとの併用は未確認です。

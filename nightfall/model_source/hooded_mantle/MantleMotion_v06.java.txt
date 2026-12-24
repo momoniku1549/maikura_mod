@@ -1,0 +1,130 @@
+package com.nightfall.regalia.client;
+
+import java.util.Arrays;
+import java.util.HashMap;
+import java.util.Map;
+
+/** Eleven cloth panels with six nested hinges each; a damped, pose-driven approximation. */
+public final class MantleMotion {
+    private static final int ROWS = 6;
+    private static final int[] GORES = {1,2,3,4,5,6,1,3,4,5,6};
+    private static final String[] NAMES = new String[GORES.length * ROWS];
+    private static final Map<String, Integer> INDICES = new HashMap<>();
+    public static final int JOINT_COUNT = NAMES.length;
+    static {
+        for (int p=0;p<GORES.length;p++) {
+            for(int row=0;row<ROWS;row++) {
+                int i=p*ROWS+row;
+                NAMES[i]="mantle"+(p<6?"Right":"Left")+GORES[p]+"_"+(row+1);
+                INDICES.put(NAMES[i],i);
+            }
+        }
+    }
+    private final double[] angles = new double[JOINT_COUNT*3];
+    private final double[] velocity = new double[JOINT_COUNT*3];
+    private final double[] targets = new double[JOINT_COUNT*3];
+    private final double[] draw = new double[JOINT_COUNT*3];
+    private double previousTick=Double.NaN;
+
+    public record Input(double tick, double forward, double strafe, double vertical,
+                        double yawChange, double rightLeg, double leftLeg,
+                        double rightArm, double leftArm, double bodyPitch,
+                        boolean sprint, boolean crouch, boolean ground, boolean gliding,
+                        boolean swimming, boolean sleeping, double phaseOffset, double strength) {}
+    public static int jointIndex(String name) { return INDICES.getOrDefault(name,-1); }
+    public static String jointName(int index) { return NAMES[index]; }
+    public double degrees(int index,int axis) { return draw[index*3+axis]; }
+    public float radians(int index,int axis) { return (float)Math.toRadians(degrees(index,axis)); }
+
+    public void update(Input in) {
+        double t=finite(in.tick,0), f=clamp(finite(in.forward,0),-1.1,1.1);
+        double s=clamp(finite(in.strafe,0),-1.1,1.1);
+        double speed=Math.hypot(f,s), move=clamp(speed/.29,0,1.6);
+        double strength=clamp(finite(in.strength,1),0,1.5);
+        double phase=t*.31+finite(in.phaseOffset,0);
+        double fall=in.ground?0:clamp(-finite(in.vertical,0),0,1.1);
+        double body=clamp(finite(in.bodyPitch,0),-45,45);
+        double rl=clamp(finite(in.rightLeg,0)-body,-78,78);
+        double ll=clamp(finite(in.leftLeg,0)-body,-78,78);
+        double ra=clamp(finite(in.rightArm,0)-body,-78,78);
+        double la=clamp(finite(in.leftArm,0)-body,-78,78);
+        double wind=strength*clamp(2+60*Math.max(0,f)+20*Math.abs(s)+8*move+
+                    (in.sprint&&speed>.015?9:0)+24*fall+(in.crouch?7:0),0,47);
+        if(in.gliding) wind=Math.max(wind,44*strength);
+        if(in.swimming) wind=Math.max(wind,24*strength);
+        double reverse=strength*(1.5+30*Math.max(0,-f));
+        double ripple=strength*(.65+2.4*move+1.1*fall);
+        double drift=strength*clamp(s*28+finite(in.yawChange,0)*.12,-10,10);
+        // Keep the overlapping front sheets coherent. Pose clearances are shared on
+        // both sides, so the seam stays closed rather than swinging like two doors.
+        double armFront=clamp(Math.max(0,-Math.min(ra,la))*.72,0,42);
+        double armBack=clamp(Math.max(0,Math.max(ra,la))*.60,0,36);
+        double legFront=clamp(Math.max(0,-Math.min(rl,ll))*.91,0,60);
+        double legBack=clamp(Math.max(0,Math.max(rl,ll))*.87,0,58);
+        if(in.gliding||in.swimming) { armFront=armBack=legFront=legBack=0; }
+        final double frontRoot=Math.max(reverse*.6,armFront);
+        final double backRoot=Math.max(wind*.52,armBack);
+        final double frontLower=Math.max(frontRoot+reverse*.5,legFront);
+        final double backLower=Math.max(backRoot+wind*.42,legBack);
+        for(int p=0;p<GORES.length;p++) {
+            int gore=GORES[p], base=p*ROWS;
+            boolean front=gore<=2, back=gore>=5;
+            double outward=p<6?1:-1;
+            double blend=front?1:back?0:gore==3?.72:.25;
+            // Side gores interpolate between front and rear; outer side bends
+            // outward to make room for arms without peeling the center seam.
+            double root=blend*frontRoot-(1-blend)*backRoot;
+            double lower=blend*frontLower-(1-blend)*backLower;
+            double sideFactor=(gore==3||gore==4)?1:gore==5?.35:0;
+            double sideArm=p<6?ra:la;
+            double flare=sideFactor*strength*clamp(1.4+move*2.6+Math.abs(sideArm)*.045+fall*1.8,0,11);
+            double shift=front||gore==6?0:drift*sideFactor;
+            set(base,root,shift*.12,outward*flare*.6);
+            set(base+1,0,shift*.05,outward*flare*.18);
+            set(base+2,0,0,outward*flare*.10);
+            set(base+3,clamp(lower-root,-30,30),shift*.04,outward*flare*.10);
+            for(int j=4;j<ROWS;j++){
+                double wave=Math.sin(phase*1.32-j*.86 + (front||gore==6?0:outward*.38));
+                double pitch=clamp((blend*reverse-(1-blend)*wind)*.045+wave*ripple,-6,6);
+                set(base+j,pitch,shift*.03,sideFactor*(outward*flare*.08+wave*ripple*.17));
+            }
+        }
+        if(in.sleeping||strength==0) Arrays.fill(targets,0);
+        double dt=(t-previousTick)/20;
+        if(!Double.isFinite(previousTick)||dt<-.05||dt>.65||in.sleeping||strength==0){
+            System.arraycopy(targets,0,angles,0,angles.length);
+            Arrays.fill(velocity,0);previousTick=t;
+        }else if(dt>0){
+            for(int i=0;i<angles.length;i++){
+                double omega=17-(i/3%ROWS)*1.85;
+                double y=angles[i]-targets[i], c=velocity[i]+omega*y;
+                double decay=Math.exp(-omega*dt);
+                angles[i]=targets[i]+(y+c*dt)*decay;
+                velocity[i]=(velocity[i]-omega*c*dt)*decay;
+            }
+            previousTick=t;
+        }
+        System.arraycopy(angles,0,draw,0,angles.length);
+        // Immediate pose envelope for limbs: the wind response remains damped.
+        // This is not mesh collision detection; very large custom poses may clip.
+        if(!in.sleeping&&strength>0&&!in.swimming&&!in.gliding){
+            for(int p=0;p<GORES.length;p++){
+                int g=GORES[p], root=p*ROWS*3, knee=root+3*3;
+                double blend=g<=2?1:g>=5?0:g==3?.72:.25;
+                if(blend>=.7){
+                    draw[root]=Math.max(draw[root],armFront*blend);
+                    double sum=draw[root]+draw[root+3]+draw[root+6]+draw[knee];
+                    draw[knee]+=Math.max(0,legFront*blend-sum);
+                }else if(blend<=.25){
+                    draw[root]=Math.min(draw[root],-armBack*(1-blend));
+                    double sum=draw[root]+draw[root+3]+draw[root+6]+draw[knee];
+                    draw[knee]-=Math.max(0,legBack*(1-blend)+sum);
+                }
+            }
+        }
+        for(int i=0;i<draw.length;i++)draw[i]=clamp(finite(draw[i],0),-65,65);
+    }
+    private void set(int i,double x,double y,double z){targets[i*3]=x;targets[i*3+1]=y;targets[i*3+2]=z;}
+    private static double finite(double x,double fallback){return Double.isFinite(x)?x:fallback;}
+    private static double clamp(double x,double lo,double hi){return Math.max(lo,Math.min(hi,x));}
+}

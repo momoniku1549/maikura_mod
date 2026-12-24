@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " SI",
+    " IS",
+    "GT "
+  ],
+  "key": {
+    "I": {
+      "item": "nightfall_weapons_test:night_steel"
+    },
+    "S": {
+      "item": "nightfall_weapons_test:night_shard"
+    },
+    "G": {
+      "item": "minecraft:gold_ingot"
+    },
+    "T": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "nightfall_weapons_test:rapier",
+    "count": 1
+  }
+}

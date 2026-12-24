@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "nightfall_weapons_test:block/catalyst_light"
+      }
+    }
+  ]
+}

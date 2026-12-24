@@ -1,0 +1,46 @@
+{
+  "groups": [
+    "Chamfered_White_Silver_Blade",
+    "Ivory_Wrapped_Grip",
+    "Gold_Collars",
+    "Openwork_Hilt",
+    "Guard_Neck",
+    "Star_Ray_1",
+    "Seal_Crystal_1",
+    "Star_Ray_2",
+    "Seal_Crystal_2",
+    "Star_Ray_3",
+    "Seal_Crystal_3",
+    "Star_Ray_4",
+    "Seal_Crystal_4",
+    "Star_Ray_5",
+    "Seal_Crystal_5",
+    "Star_Ray_6",
+    "Seal_Crystal_6",
+    "Star_Openwork",
+    "Central_Silver_Bezel",
+    "Central_Black_Crystal",
+    "Gem_Claws",
+    "Pommel_Metal",
+    "Pommel_Gem",
+    "Pommel_Petals",
+    "Six_Seals_Accent"
+  ],
+  "quads": 1312,
+  "triangles": 2284,
+  "bounds_min": [
+    -0.162,
+    -0.226,
+    -0.047
+  ],
+  "bounds_max": [
+    0.162,
+    0.82,
+    0.047
+  ],
+  "dimensions": [
+    0.324,
+    1.046,
+    0.094
+  ]
+}

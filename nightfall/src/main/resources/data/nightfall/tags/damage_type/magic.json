@@ -1,0 +1,17 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:magic",
+    "minecraft:indirect_magic",
+    "minecraft:dragon_breath",
+    "nightfall_weapons_test:void_magic",
+    {
+      "id": "#forge:magic",
+      "required": false
+    },
+    {
+      "id": "#c:is_magic",
+      "required": false
+    }
+  ]
+}

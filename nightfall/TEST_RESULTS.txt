@@ -1,0 +1,21 @@
+Forge 1.20.1 dev server with user-provided SlashBlade Resharped 1.9.68 remapped for development
+[09:14:23] [Server thread/INFO] [co.ni.we.ga.BloodGameTests/]: Nightfall link verified: combo=slashblade:combo_a1 art=slashblade:void_slash
+[09:14:24] [Server thread/INFO] [co.ni.we.ga.BloodGameTests/]: Nightfall charge release: slashblade:void_slash
+[09:14:32] [Server thread/INFO] [minecraft/GameTestServer]: All 34 required tests passed :)
+BUILD SUCCESSFUL in 1m 39s
+Standalone without SlashBlade
+[09:14:34] [Server thread/INFO] [minecraft/GameTestServer]: All 34 required tests passed :)
+BUILD SUCCESSFUL in 1m 40s
+2026-12-24 09:15:05,317 main WARN Advanced terminal features are not available in this environment
+PASS 297 poses, blade lengths, first-person grip hiding, finite vertices, unit normals, GUI/drop bounds, third-person grip.
+2026-12-24 09:15:08,566 main WARN Advanced terminal features are not available in this environment
+PASS 260 vertical idle axis, identical grips across form changes for both hands and views, no custom swing hook.
+2026-12-24 09:15:12,572 main WARN Advanced terminal features are not available in this environment
+PASS 1968 blood flame frames, colour, finite geometry, quality settings and expiry.
+PASS native arc tint: 1280 samples, alpha unchanged, unrelated effects excluded.
+PASS Resharped OBJ loader 7 groups, 5112 vertices
+2026-12-24 09:15:22,855 main WARN Advanced terminal features are not available in this environment
+PASS native SlashBlade OBJ: 3456 vertices crimson
+Final client-only change to translucent triangle layer rebuilt after server tests. Production renderer descriptor matched against Resharped 1.9.68. No graphical client test.
+
+No graphical game client or shaders tested.

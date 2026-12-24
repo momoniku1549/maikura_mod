@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "nightfall_weapons_test:night_shard"
+    },
+    {
+      "item": "nightfall_weapons_test:night_shard"
+    },
+    {
+      "item": "nightfall_weapons_test:night_shard"
+    },
+    {
+      "item": "nightfall_weapons_test:night_shard"
+    },
+    {
+      "item": "minecraft:diamond"
+    }
+  ],
+  "result": {
+    "item": "nightfall_weapons_test:combo_crystal",
+    "count": 1
+  }
+}

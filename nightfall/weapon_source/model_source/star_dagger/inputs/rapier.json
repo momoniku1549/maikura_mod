@@ -1,0 +1,4896 @@
+{
+  "credit": "Original Nightfall Nocturne voxel weapons",
+  "gui_light": "front",
+  "ambientocclusion": false,
+  "textures": {
+    "atlas": "nightfall_weapons_test:item/nocturne_voxel",
+    "particle": "nightfall_weapons_test:item/nocturne_voxel"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        0,
+        0,
+        -40
+      ],
+      "translation": [
+        -3.4561,
+        -4.4492,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        -4.7700000000000005,
+        0
+      ],
+      "scale": [
+        0.53,
+        0.53,
+        0.53
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0.51334,
+        0
+      ],
+      "scale": [
+        0.45882,
+        0.66678,
+        0.45882
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        -10
+      ],
+      "translation": [
+        0,
+        -2,
+        2
+      ],
+      "scale": [
+        0.78,
+        1.13352,
+        0.78
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90,
+        10
+      ],
+      "translation": [
+        0,
+        -2,
+        2
+      ],
+      "scale": [
+        0.78,
+        1.13352,
+        0.78
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        20
+      ],
+      "translation": [
+        1.13,
+        -0.866,
+        -0.35
+      ],
+      "scale": [
+        0.7,
+        0.90682,
+        0.7
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -90,
+        -20
+      ],
+      "translation": [
+        1.13,
+        -0.866,
+        -0.35
+      ],
+      "scale": [
+        0.7,
+        0.90682,
+        0.7
+      ]
+    }
+  },
+  "elements": [
+    {
+      "name": "wrapped grip",
+      "from": [
+        7.35,
+        5.15,
+        7.43
+      ],
+      "to": [
+        8.65,
+        10.85,
+        8.57
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            8.0,
+            7.25,
+            10.5,
+            12.5
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            8.0,
+            7.25,
+            10.5,
+            12.5
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            12.0,
+            0.0,
+            14.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            12.0,
+            0.0,
+            14.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            12.0,
+            0.0,
+            14.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            12.0,
+            0.0,
+            14.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "ornamental pommel setting middle",
+      "from": [
+        7.17,
+        4.199999999999999,
+        7.36
+      ],
+      "to": [
+        8.83,
+        5.0,
+        8.64
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            8.0,
+            13.0,
+            11.0,
+            15.5
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            8.0,
+            13.0,
+            11.0,
+            15.5
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "ornamental pommel setting bottom",
+      "from": [
+        7.4688,
+        3.9499999999999997,
+        7.48
+      ],
+      "to": [
+        8.5312,
+        4.199999999999999,
+        8.52
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "ornamental pommel setting top",
+      "from": [
+        7.4688,
+        5.0,
+        7.48
+      ],
+      "to": [
+        8.5312,
+        5.25,
+        8.52
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "ornamental pommel crystal bevel front",
+      "from": [
+        7.55,
+        4.1499999999999995,
+        7.24
+      ],
+      "to": [
+        8.45,
+        5.05,
+        7.36
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          4.6,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "ornamental pommel amethyst table front",
+      "from": [
+        7.67,
+        4.27,
+        7.13
+      ],
+      "to": [
+        8.33,
+        4.93,
+        7.24
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            4.5,
+            11.25,
+            7.25,
+            14.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            4.5,
+            11.25,
+            7.25,
+            14.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          4.6,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "ornamental pommel crystal bevel back",
+      "from": [
+        7.55,
+        4.1499999999999995,
+        8.64
+      ],
+      "to": [
+        8.45,
+        5.05,
+        8.76
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          4.6,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "ornamental pommel amethyst table back",
+      "from": [
+        7.67,
+        4.27,
+        8.76
+      ],
+      "to": [
+        8.33,
+        4.93,
+        8.87
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            4.5,
+            11.25,
+            7.25,
+            14.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            4.5,
+            11.25,
+            7.25,
+            14.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            2.0,
+            8.0,
+            4.0,
+            10.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          4.6,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "ornamental pommel claw front",
+      "from": [
+        7.324999999999999,
+        4.4799999999999995,
+        7.16
+      ],
+      "to": [
+        7.535,
+        4.72,
+        7.36
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          7.43,
+          4.6,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "ornamental pommel claw back",
+      "from": [
+        7.324999999999999,
+        4.4799999999999995,
+        8.64
+      ],
+      "to": [
+        7.535,
+        4.72,
+        8.84
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          7.43,
+          4.6,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "ornamental pommel claw front",
+      "from": [
+        8.465,
+        4.4799999999999995,
+        7.16
+      ],
+      "to": [
+        8.675,
+        4.72,
+        7.36
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.57,
+          4.6,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "ornamental pommel claw back",
+      "from": [
+        8.465,
+        4.4799999999999995,
+        8.64
+      ],
+      "to": [
+        8.675,
+        4.72,
+        8.84
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.57,
+          4.6,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "beveled collar core",
+      "from": [
+        7.23,
+        5.15,
+        7.31
+      ],
+      "to": [
+        8.77,
+        5.550000000000001,
+        8.69
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            8.0,
+            13.0,
+            11.0,
+            15.5
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            8.0,
+            13.0,
+            11.0,
+            15.5
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "fine collar bead",
+      "from": [
+        7.16,
+        5.260000000000001,
+        7.25
+      ],
+      "to": [
+        8.84,
+        5.37,
+        8.75
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "beveled collar core",
+      "from": [
+        7.23,
+        10.45,
+        7.31
+      ],
+      "to": [
+        8.77,
+        10.85,
+        8.69
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            8.0,
+            13.0,
+            11.0,
+            15.5
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            8.0,
+            13.0,
+            11.0,
+            15.5
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "fine collar bead",
+      "from": [
+        7.16,
+        10.559999999999999,
+        7.25
+      ],
+      "to": [
+        8.84,
+        10.67,
+        8.75
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "guard heart",
+      "from": [
+        6.96,
+        10.87,
+        7.55
+      ],
+      "to": [
+        9.04,
+        11.57,
+        8.45
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "lower heart bevel",
+      "from": [
+        7.24,
+        10.7,
+        7.64
+      ],
+      "to": [
+        8.76,
+        10.87,
+        8.36
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "upper heart bevel",
+      "from": [
+        7.2,
+        11.57,
+        7.64
+      ],
+      "to": [
+        8.8,
+        11.71,
+        8.36
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "angled crest leaf",
+      "from": [
+        6.9,
+        11.05,
+        7.64
+      ],
+      "to": [
+        7.42,
+        12.0,
+        8.36
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          7.16,
+          11.52,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "angled crest leaf",
+      "from": [
+        8.58,
+        11.05,
+        7.64
+      ],
+      "to": [
+        9.1,
+        12.0,
+        8.36
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.84,
+          11.52,
+          8
+        ],
+        "axis": "z",
+        "angle": -45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "central violet emblem front",
+      "from": [
+        7.7,
+        10.96,
+        7.4
+      ],
+      "to": [
+        8.3,
+        11.56,
+        7.55
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          11.26,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "central violet emblem back",
+      "from": [
+        7.7,
+        10.96,
+        8.45
+      ],
+      "to": [
+        8.3,
+        11.56,
+        8.6
+      ],
+      "shade": false,
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            10.0,
+            0.0,
+            12.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8,
+          11.26,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "outer swept bow 1",
+      "from": [
+        8.934999999999999,
+        10.88,
+        7.785
+      ],
+      "to": [
+        10.555,
+        11.6,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "outer swept bow 2",
+      "from": [
+        10.34884277794286,
+        10.748225369626583,
+        7.785
+      ],
+      "to": [
+        11.46884277794286,
+        11.368225369626584,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          10.90884277794286,
+          11.058225369626584,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "outer swept bow 3",
+      "from": [
+        11.33249525977135,
+        10.236641035367537,
+        7.785
+      ],
+      "to": [
+        11.82249525977135,
+        11.056641035367537,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          11.57749525977135,
+          10.646641035367537,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "outer swept bow 4",
+      "from": [
+        11.73741733066111,
+        9.67771229042807,
+        7.785
+      ],
+      "to": [
+        12.137417330661108,
+        10.527712290428072,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          11.937417330661109,
+          10.102712290428071,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "outer swept bow 5",
+      "from": [
+        11.88252969766524,
+        8.313593249374234,
+        7.785
+      ],
+      "to": [
+        12.25252969766524,
+        9.873593249374233,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "outer swept bow 6",
+      "from": [
+        11.623478129333328,
+        6.986116371941446,
+        7.785
+      ],
+      "to": [
+        11.983478129333328,
+        8.536116371941446,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          11.803478129333328,
+          7.761116371941446,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "outer swept bow 7",
+      "from": [
+        10.813489873393708,
+        5.732702806900949,
+        7.785
+      ],
+      "to": [
+        11.18348987339371,
+        7.432702806900949,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          10.998489873393709,
+          6.582702806900949,
+          8
+        ],
+        "axis": "z",
+        "angle": -45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "outer swept bow 8",
+      "from": [
+        9.045076308353211,
+        5.607714550961328,
+        7.785
+      ],
+      "to": [
+        10.595076308353212,
+        5.947714550961328,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          9.820076308353212,
+          5.777714550961328,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "outer swept bow 9",
+      "from": [
+        8.560302353619504,
+        4.276365905328497,
+        7.785
+      ],
+      "to": [
+        8.850302353619503,
+        5.796365905328496,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          8.705302353619503,
+          5.036365905328497,
+          8
+        ],
+        "axis": "z",
+        "angle": -45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "outer swept bow 10",
+      "from": [
+        7.393005276318584,
+        4.429068828027577,
+        7.785
+      ],
+      "to": [
+        8.313005276318584,
+        4.689068828027577,
+        8.215
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "crown fin 1",
+      "from": [
+        10.299551813004514,
+        11.013073372946037,
+        7.805
+      ],
+      "to": [
+        11.239551813004516,
+        11.733073372946036,
+        8.195
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          10.769551813004515,
+          11.373073372946036,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "crown fin 2",
+      "from": [
+        11.101235660364994,
+        11.368278780248037,
+        7.805
+      ],
+      "to": [
+        11.601235660364994,
+        12.108278780248035,
+        8.195
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          11.351235660364994,
+          11.738278780248036,
+          8
+        ],
+        "axis": "z",
+        "angle": -45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "crown fin 3",
+      "from": [
+        11.468628542787126,
+        11.934782930122655,
+        7.805
+      ],
+      "to": [
+        12.258628542787125,
+        12.214782930122656,
+        8.195
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          11.863628542787126,
+          12.074782930122655,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "crown fin 4",
+      "from": [
+        12.077523490343221,
+        12.231431983599801,
+        7.805
+      ],
+      "to": [
+        12.647523490343222,
+        12.331431983599803,
+        8.195
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          12.362523490343222,
+          12.281431983599802,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "inner crescent 1",
+      "from": [
+        9.286231060122937,
+        10.168768939877063,
+        7.81
+      ],
+      "to": [
+        9.836231060122937,
+        11.388768939877062,
+        8.19
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          9.561231060122937,
+          10.778768939877063,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "inner crescent 2",
+      "from": [
+        9.880968407382783,
+        9.601083055062393,
+        7.81
+      ],
+      "to": [
+        10.270968407382783,
+        10.521083055062395,
+        8.19
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          10.075968407382783,
+          10.061083055062394,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "inner crescent 3",
+      "from": [
+        10.069474694519691,
+        8.899628230370661,
+        7.81
+      ],
+      "to": [
+        10.369474694519692,
+        9.79962823037066,
+        8.19
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "inner crescent 4",
+      "from": [
+        9.978929413324689,
+        8.293606177629604,
+        7.81
+      ],
+      "to": [
+        10.218929413324688,
+        9.093606177629605,
+        8.19
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          10.098929413324688,
+          8.693606177629604,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "inner crescent 5",
+      "from": [
+        9.658574428244059,
+        7.762774421002922,
+        7.81
+      ],
+      "to": [
+        9.838574428244058,
+        8.582774421002922,
+        8.19
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          9.748574428244059,
+          8.172774421002922,
+          8
+        ],
+        "axis": "z",
+        "angle": -45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "inner crescent 6",
+      "from": [
+        9.087466408506398,
+        7.824081699291578,
+        7.81
+      ],
+      "to": [
+        9.617466408506399,
+        7.924081699291578,
+        8.19
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          9.352466408506398,
+          7.874081699291578,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "rising counter quillon 1",
+      "from": [
+        5.945000000000001,
+        10.915,
+        7.79
+      ],
+      "to": [
+        7.065,
+        11.485,
+        8.21
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "rising counter quillon 2",
+      "from": [
+        5.319739151933832,
+        11.104372115518652,
+        7.79
+      ],
+      "to": [
+        6.139739151933832,
+        11.544372115518653,
+        8.21
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          5.729739151933832,
+          11.324372115518653,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "rising counter quillon 3",
+      "from": [
+        5.022848794828642,
+        11.255373740076331,
+        7.79
+      ],
+      "to": [
+        5.312848794828641,
+        12.165373740076332,
+        8.21
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          5.167848794828641,
+          11.710373740076331,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "rising counter quillon 4",
+      "from": [
+        4.38834639097458,
+        12.008107021397498,
+        7.79
+      ],
+      "to": [
+        5.008346390974579,
+        12.1081070213975,
+        8.21
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          4.69834639097458,
+          12.058107021397499,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "counter thorn 1",
+      "from": [
+        6.680190296114372,
+        10.340190296114372,
+        7.83
+      ],
+      "to": [
+        7.020190296114372,
+        11.160190296114372,
+        8.17
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          6.850190296114372,
+          10.750190296114372,
+          8
+        ],
+        "axis": "z",
+        "angle": -45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "counter thorn 2",
+      "from": [
+        5.938977937150245,
+        10.286748728195565,
+        7.83
+      ],
+      "to": [
+        6.728977937150246,
+        10.516748728195566,
+        8.17
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          6.333977937150245,
+          10.401748728195566,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "counter thorn 3",
+      "from": [
+        5.672575282071746,
+        10.233116864162387,
+        7.83
+      ],
+      "to": [
+        6.1325752820717465,
+        10.333116864162388,
+        8.17
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "pommel thorn 1",
+      "from": [
+        6.932127105184962,
+        4.516103772282145,
+        7.805
+      ],
+      "to": [
+        7.552127105184961,
+        4.896103772282146,
+        8.195
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          7.242127105184961,
+          4.7061037722821455,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "pommel thorn 2",
+      "from": [
+        6.752477515073284,
+        4.633984239860928,
+        7.805
+      ],
+      "to": [
+        6.962477515073285,
+        5.303984239860928,
+        8.195
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          6.857477515073285,
+          4.968984239860928,
+          8
+        ],
+        "axis": "z",
+        "angle": 45,
+        "rescale": false
+      }
+    },
+    {
+      "name": "pommel thorn 3",
+      "from": [
+        6.249402503924617,
+        5.164643952983281,
+        7.805
+      ],
+      "to": [
+        6.779402503924616,
+        5.26464395298328,
+        8.195
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          6.514402503924616,
+          5.21464395298328,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "lower spur 1",
+      "from": [
+        6.902888309859848,
+        4.110069393394204,
+        7.83
+      ],
+      "to": [
+        7.5428883098598485,
+        4.410069393394204,
+        8.17
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          7.222888309859848,
+          4.260069393394204,
+          8
+        ],
+        "axis": "z",
+        "angle": 22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "lower spur 2",
+      "from": [
+        6.490776619719696,
+        4.095138786788407,
+        7.83
+      ],
+      "to": [
+        7.090776619719696,
+        4.245138786788408,
+        8.17
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            11.0,
+            7.25,
+            12.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "lower spur 3",
+      "from": [
+        6.192575292180447,
+        4.1844547188049965,
+        7.83
+      ],
+      "to": [
+        6.672575292180447,
+        4.274454718804996,
+        8.17
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "south": {
+          "uv": [
+            13.0,
+            7.25,
+            14.5,
+            10.25
+          ],
+          "texture": "#atlas",
+          "rotation": 90
+        },
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      },
+      "rotation": {
+        "origin": [
+          6.432575292180447,
+          4.2294547188049965,
+          8
+        ],
+        "axis": "z",
+        "angle": -22.5,
+        "rescale": false
+      }
+    },
+    {
+      "name": "blade root",
+      "from": [
+        7.08,
+        11.55,
+        7.73
+      ],
+      "to": [
+        8.92,
+        12.65,
+        8.27
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            0.5,
+            11.25,
+            4.0,
+            14.75
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "blade shoulder",
+      "from": [
+        7.2,
+        12.65,
+        7.75
+      ],
+      "to": [
+        8.8,
+        13.5,
+        8.25
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            14.625,
+            12.622159,
+            15.875,
+            13.25
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            14.625,
+            12.622159,
+            15.875,
+            13.25
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "blade slender flats",
+      "from": [
+        7.31,
+        13.5,
+        7.77
+      ],
+      "to": [
+        8.69,
+        26.3,
+        8.23
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            14.625,
+            3.167614,
+            15.875,
+            12.622159
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            14.625,
+            3.167614,
+            15.875,
+            12.622159
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "blade taper",
+      "from": [
+        7.49,
+        26.3,
+        7.82
+      ],
+      "to": [
+        8.51,
+        28.45,
+        8.18
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            14.625,
+            1.579545,
+            15.875,
+            3.167614
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            14.625,
+            1.579545,
+            15.875,
+            3.167614
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "tip step",
+      "from": [
+        7.72,
+        28.45,
+        7.86
+      ],
+      "to": [
+        8.28,
+        29.65,
+        8.14
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            14.625,
+            0.693182,
+            15.875,
+            1.579545
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            14.625,
+            0.693182,
+            15.875,
+            1.579545
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    },
+    {
+      "name": "point",
+      "from": [
+        7.86,
+        29.65,
+        7.92
+      ],
+      "to": [
+        8.14,
+        30.25,
+        8.08
+      ],
+      "shade": true,
+      "faces": {
+        "north": {
+          "uv": [
+            14.625,
+            0.25,
+            15.875,
+            0.693182
+          ],
+          "texture": "#atlas"
+        },
+        "south": {
+          "uv": [
+            14.625,
+            0.25,
+            15.875,
+            0.693182
+          ],
+          "texture": "#atlas"
+        },
+        "east": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "west": {
+          "uv": [
+            2.0,
+            0.0,
+            3.0,
+            6.0
+          ],
+          "texture": "#atlas"
+        },
+        "up": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        },
+        "down": {
+          "uv": [
+            4.0,
+            0.0,
+            6.0,
+            2.0
+          ],
+          "texture": "#atlas"
+        }
+      }
+    }
+  ],
+  "overrides": [
+    {
+      "predicate": {
+        "nightfall_weapons_test:ready": 1.0
+      },
+      "model": "nightfall_weapons_test:item/rapier_ready"
+    }
+  ]
+}

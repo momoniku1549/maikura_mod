@@ -1,0 +1,56 @@
+import com.nightfall.regalia.client.MantleMotion;
+import java.util.HashSet;
+
+public final class MantleMotionTest {
+    static MantleMotion.Input input(double t,double f,double rl,double ll,double ra,double la,boolean sprint,double power) {
+        return new MantleMotion.Input(t,f,0,0,0,rl,ll,ra,la,0,sprint,false,true,false,false,false,0,power);
+    }
+    static double sum(MantleMotion m,String panel) {
+        double val=0;
+        for(int i=1;i<=4;i++)val+=m.degrees(MantleMotion.jointIndex(panel+"_"+i),0);
+        return val;
+    }
+    static void check(boolean pass,String label) {
+        if(!pass)throw new AssertionError(label);
+    }
+    public static void main(String[] args) {
+        var names=new HashSet<String>();
+        check(MantleMotion.JOINT_COUNT==66,"66 joints");
+        for(int i=0;i<MantleMotion.JOINT_COUNT;i++){
+            String name=MantleMotion.jointName(i);
+            check(names.add(name)&&MantleMotion.jointIndex(name)==i,"unique joint");
+        }
+        check(MantleMotion.jointIndex("mantleLeft2_1")==-1,"underlap layout");
+        var idle=new MantleMotion();
+        idle.update(input(0,0,0,0,0,0,false,1));
+        double still=sum(idle,"mantleRight6");
+        var walk=new MantleMotion();
+        walk.update(input(0,.22,25,-25,-18,18,false,1));
+        var run=new MantleMotion();
+        run.update(input(0,.43,35,-35,-23,23,true,1));
+        check(sum(run,"mantleRight6")<sum(walk,"mantleRight6"),"sprint trails more");
+        check(sum(walk,"mantleRight6")<still,"walk trails more than idle");
+        check(sum(run,"mantleRight1")>=31.8,"front leg clearance");
+        check(run.degrees(MantleMotion.jointIndex("mantleRight1_1"),0)>=16.5,"front arm clearance");
+        check(sum(run,"mantleRight6")<=-30.4,"back leg clearance");
+        for(int i=0;i<=240;i++){
+            double t=i/8.0;
+            walk.update(input(t,.2,Math.sin(t)*40,-Math.sin(t)*40,-Math.sin(t)*25,Math.sin(t)*25,false,1));
+            for(int row=1;row<=6;row++)for(int axis=0;axis<3;axis++) {
+                double a=walk.degrees(MantleMotion.jointIndex("mantleRight1_"+row),axis);
+                double b=walk.degrees(MantleMotion.jointIndex("mantleLeft1_"+row),axis);
+                check(Math.abs(a-b)<1e-8,"front sheets stay coherent");
+            }
+            for(int j=0;j<66;j++)for(int axis=0;axis<3;axis++)
+                check(Double.isFinite(walk.degrees(j,axis))&&Math.abs(walk.degrees(j,axis))<=65,"finite limits");
+        }
+        for(int i=241;i<=640;i++)walk.update(input(i/8.,0,0,0,0,0,false,1));
+        check(Math.abs(sum(walk,"mantleRight6")-still)<2,"settles after stopping");
+        walk.update(input(81,0,0,0,0,0,false,0));
+        for(int j=0;j<66;j++)for(int a=0;a<3;a++)check(walk.degrees(j,a)==0,"disabled restores rest");
+        walk.update(input(82,Double.NaN,Double.NaN,Double.POSITIVE_INFINITY,Double.NaN,0,false,1));
+        for(int j=0;j<66;j++)for(int a=0;a<3;a++)check(Double.isFinite(walk.degrees(j,a)),"nonfinite input");
+        check(Math.abs(sum(idle,"mantleRight6")-still)<1e-8,"wearers independent");
+        System.out.println("Mantle motion: 66 joints; gait, sprint, seam, clearance, settling, disabled and finite input checks passed.");
+    }
+}

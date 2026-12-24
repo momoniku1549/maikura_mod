@@ -1,0 +1,6 @@
+{
+ "name":"nightfall_weapons_test:bloodcrystal_crimson",
+ "enchantments":[{"id":"minecraft:unbreaking","lvl":1}],
+ "properties":{"attack_base":14.0,"max_damage":2031,"slash_art":"slashblade:void_slash","sword_type":["bewitched"],"destructable":false},
+ "render":{"summon_sword_color":-2357203,"carry_type":"default","model":"nightfall_weapons_test:model/crimson.obj","texture":"nightfall_weapons_test:model/crimson.png"}
+}

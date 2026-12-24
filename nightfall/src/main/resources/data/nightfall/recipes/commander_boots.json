@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "C C",
+    "C C",
+    "L L"
+  ],
+  "key": {
+    "C": {
+      "item": "nightfall:black_silk"
+    },
+    "L": {
+      "item": "minecraft:leather"
+    }
+  },
+  "result": {
+    "item": "nightfall:commander_boots"
+  }
+}

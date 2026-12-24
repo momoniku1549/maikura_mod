@@ -1,0 +1,2 @@
+Noir_Commander_DrapedMantle_v0.17.glb: GLB reimport PASS — 79 mesh groups, 4563 triangles, height 2.217 blocks; all group names, UVs, textures present.
+Noir_Commander_DrapedMantle_Clothing_v0.17.glb: GLB reimport PASS — 73 mesh groups, 4491 triangles, height 2.217 blocks; all group names, UVs, textures present.

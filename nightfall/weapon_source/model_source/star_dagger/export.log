@@ -1,0 +1,86 @@
+Info: Saved "Nightfall_Star_Dagger.blend"
+ERROR Draco mesh compression is not available because library could not be found at /usr/bin/4.3/python/lib/python3.13/site-packages/libextern_draco.so
+14:59:57 | INFO: Starting glTF 2.0 export
+14:59:57 | INFO: Extracting primitive: Chamfered_White_Silver_Blade
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Ivory_Wrapped_Grip
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Gold_Collars
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Openwork_Hilt
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Guard_Neck
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Star_Ray_1
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Seal_Crystal_1
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Star_Ray_2
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Seal_Crystal_2
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Star_Ray_3
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Seal_Crystal_3
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Star_Ray_4
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Seal_Crystal_4
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Star_Ray_5
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Seal_Crystal_5
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Star_Ray_6
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Seal_Crystal_6
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Star_Openwork
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Central_Silver_Bezel
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Central_Black_Crystal
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Gem_Claws
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Pommel_Metal
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Pommel_Gem
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Pommel_Petals
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Extracting primitive: Six_Seals_Accent
+14:59:57 | INFO: Primitives created: 1
+14:59:57 | INFO: Finished glTF 2.0 export in 0.047359466552734375 s
+
+14:59:57 | INFO: Data are loaded, start creating Blender stuff
+14:59:57 | INFO: Blender create Mesh node Chamfered_White_Silver_Blade
+14:59:57 | INFO: Blender create Mesh node Ivory_Wrapped_Grip
+14:59:57 | INFO: Blender create Mesh node Gold_Collars
+14:59:57 | INFO: Blender create Mesh node Openwork_Hilt
+14:59:57 | INFO: Blender create Mesh node Guard_Neck
+14:59:57 | INFO: Blender create Mesh node Star_Ray_1
+14:59:57 | INFO: Blender create Mesh node Seal_Crystal_1
+14:59:57 | INFO: Blender create Mesh node Star_Ray_2
+14:59:57 | INFO: Blender create Mesh node Seal_Crystal_2
+14:59:57 | INFO: Blender create Mesh node Star_Ray_3
+14:59:57 | INFO: Blender create Mesh node Seal_Crystal_3
+14:59:57 | INFO: Blender create Mesh node Star_Ray_4
+14:59:57 | INFO: Blender create Mesh node Seal_Crystal_4
+14:59:57 | INFO: Blender create Mesh node Star_Ray_5
+14:59:57 | INFO: Blender create Mesh node Seal_Crystal_5
+14:59:57 | INFO: Blender create Mesh node Star_Ray_6
+14:59:57 | INFO: Blender create Mesh node Seal_Crystal_6
+14:59:57 | INFO: Blender create Mesh node Star_Openwork
+14:59:57 | INFO: Blender create Mesh node Central_Silver_Bezel
+14:59:57 | INFO: Blender create Mesh node Central_Black_Crystal
+14:59:57 | INFO: Blender create Mesh node Gem_Claws
+14:59:57 | INFO: Blender create Mesh node Pommel_Metal
+14:59:57 | INFO: Blender create Mesh node Pommel_Gem
+14:59:57 | INFO: Blender create Mesh node Pommel_Petals
+14:59:57 | INFO: Blender create Mesh node Six_Seals_Accent
+14:59:57 | INFO: glTF import finished in 0.02s
+VERIFIED GLB: 25 objects, 2284 triangles, 1.045999988913536 block length; six named rays and gems + UVs.
+Blender 4.3.2
+
+Blender quit

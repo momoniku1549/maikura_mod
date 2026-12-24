@@ -1,0 +1,22 @@
+Nightfall Regalia v0.14 検証
+ForgeGradle build: SUCCESS (reobfuscated JAR).
+Forge GameTestServer actual Forge 47.4.0: All 7 required tests passed.
+  fifthSlot, shroud, durabilityProtectionAndDrop, creativeSlotPosition
+  registryAndAnvil: 4 custom enchantments registered; actual enchant table candidate list; book application through real anvil; other armor rejected; compatible with other enchants.
+  afterimageAndPhantomState: exact 2/4/6 s grace; 10/7/4 s projectile cooldown, shroud maintained on defense.
+  combatAndSpeed: actual Forge event bus and FakePlayer; +10/20/30% movement; +20/35/50% first hit; sweep/repeated hits not boosted; potion alone not enough; opening projectile attack; non-projectile immunity excluded.
+PASS: 200 stock ModelPart poses, all 3 arm rotations fixed to body; shoulder pivot preserved.
+PASS: actual Minecraft creative SlotWrapper moved without changing its survival target (x, y).
+PASS: actual Minecraft creative SlotWrapper moved without changing its survival target (f_40220_, f_40221_).
+Actual GeckoLib 4.4.9 decoded 4 mirrored fastening cubes and empty head anchor (no old hood or cloth strip cubes).
+Actual GeckoLib 4.4.9 geometry/animation decoding passed: 118 baked cubes; test animation resolved.
+PASS: hood 93 vertices, 78 quads; connected collar, 9 body anchors and 9 blended vertices; 180 animated neck poses, valid normals.
+PASS: 1243 vertices, 1166 connected quads, 780 weighted vertices; one boundary loop, no side slits; fixed front opening and shoulders; rear hem 14.25 px back / 6.31 px up; 500 valid frames.
+PASS: rest 0.0°, walk 15.2°, sprint 28.4°, jump 11.2°, apex 10.1°, landing 11.2°, high fall 18.2°; smooth settling.
+PASS: idle -2.2°, walk -18.4°, sprint -40.2°, fall -24.2°, stopped -2.2°; 30 joints, leg envelope, independent state, strength and finite angles
+  #22 = Utf8               m_6973_(Lnet/minecraft/world/entity/LivingEntity;FFFFF)V
+          method=["setupAnim(Lnet/minecraft/world/entity/LivingEntity;FFFFF)V","m_6973_(Lnet/minecraft/world/entity/LivingEntity;FFFFF)V"]
+PASS: all model and texture assets and recipes identical; required mixins, recipes, manifest, version, CRC validated.
+PASS: reobfuscated JAR contains verified production SRG mixin descriptors.
+
+実機クライアント、Forge 47.4.29、MOD固有の銃撃・特殊ダメージとの併用は未確認。

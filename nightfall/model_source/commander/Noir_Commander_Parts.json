@@ -1,0 +1,137 @@
+{
+  "units": "Minecraft pixels (1 block = 16 pixels)",
+  "orientation": "+Y up; +Z front",
+  "pivots": {
+    "Head": [
+      0,
+      24,
+      0
+    ],
+    "Body": [
+      0,
+      12,
+      0
+    ],
+    "Arm_L": [
+      -5.5,
+      22,
+      0
+    ],
+    "Arm_R": [
+      5.5,
+      22,
+      0
+    ],
+    "Leg_L": [
+      -2,
+      12,
+      0
+    ],
+    "Leg_R": [
+      2,
+      12,
+      0
+    ],
+    "Foot_L": [
+      -2,
+      12,
+      0
+    ],
+    "Foot_R": [
+      2,
+      12,
+      0
+    ],
+    "DrapedMantle_Shoulder": [
+      0,
+      23.5,
+      -2.95
+    ],
+    "DrapedMantle_Body": [
+      0,
+      19.05,
+      -4.01
+    ]
+  },
+  "groups": [
+    "Mannequin_Head",
+    "Mannequin_Torso",
+    "Mannequin_Arm_L",
+    "Mannequin_Leg_L",
+    "Mannequin_Arm_R",
+    "Mannequin_Leg_R",
+    "Body_Jacket",
+    "Body_Stand_Collar_L",
+    "Body_Lapel_L",
+    "Body_Lapel_Edge_L",
+    "Body_Chest_Pocket_L",
+    "Body_Pocket_Flap_L",
+    "Body_Pocket_Button_L",
+    "Body_Jacket_Buttons",
+    "Body_Stand_Collar_R",
+    "Body_Lapel_R",
+    "Body_Lapel_Edge_R",
+    "Body_Chest_Pocket_R",
+    "Body_Pocket_Flap_R",
+    "Body_Pocket_Button_R",
+    "Body_Overlap",
+    "Body_Cross_Strap",
+    "Body_Collar_Clasp",
+    "Body_Strap_Brooch",
+    "Body_Belt",
+    "Body_Belt_Buckle",
+    "Body_Buckle_Pin",
+    "Body_Belt_Loop",
+    "Body_Jacket_Flap_L",
+    "Body_Jacket_Flap_Hem_L",
+    "Body_Back_Tail",
+    "Body_Jacket_Flap_R",
+    "Body_Jacket_Flap_Hem_R",
+    "Arm_L_Sleeve",
+    "Arm_L_Cuff",
+    "Arm_L_Cuff_Stripe",
+    "Arm_L_Glove",
+    "Arm_L_Glove_Seam",
+    "Arm_R_Sleeve",
+    "Arm_R_Cuff",
+    "Arm_R_Cuff_Stripe",
+    "Arm_R_Glove",
+    "Arm_R_Glove_Seam",
+    "Leg_L_Trousers",
+    "Leg_L_Thigh_Band",
+    "Leg_L_Harness",
+    "Leg_L_Buckle",
+    "Leg_L_Buckle_Inset",
+    "Foot_L_Boot",
+    "Foot_L_Sole",
+    "Foot_L_Boot_Cuff",
+    "Foot_L_Tongue",
+    "Foot_L_Eyelets",
+    "Foot_L_Laces",
+    "Foot_L_Toe_Seam",
+    "Leg_R_Trousers",
+    "Leg_R_Thigh_Band",
+    "Leg_R_Harness",
+    "Leg_R_Buckle",
+    "Leg_R_Buckle_Inset",
+    "Foot_R_Boot",
+    "Foot_R_Sole",
+    "Foot_R_Boot_Cuff",
+    "Foot_R_Tongue",
+    "Foot_R_Eyelets",
+    "Foot_R_Laces",
+    "Foot_R_Toe_Seam",
+    "DrapedMantle_Shoulder",
+    "DrapedMantle_Body",
+    "DrapedMantle_Lapel_L",
+    "DrapedMantle_Brooch_L",
+    "DrapedMantle_Lapel_R",
+    "DrapedMantle_Brooch_R",
+    "DrapedMantle_Chain",
+    "Head_Cap_Band",
+    "Head_Cap_Crown",
+    "Head_Cap_Piping",
+    "Head_Cap_Visor",
+    "Head_Cap_Emblem"
+  ]
+}

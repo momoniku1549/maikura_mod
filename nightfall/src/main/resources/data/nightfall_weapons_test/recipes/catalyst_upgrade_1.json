@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "nightfall_weapons_test:night_shard"
+    },
+    {
+      "item": "nightfall_weapons_test:night_shard"
+    },
+    {
+      "item": "nightfall_weapons_test:night_shard"
+    },
+    {
+      "item": "nightfall_weapons_test:night_shard"
+    }
+  ],
+  "result": {
+    "item": "nightfall_weapons_test:catalyst_upgrade_1",
+    "count": 1
+  }
+}

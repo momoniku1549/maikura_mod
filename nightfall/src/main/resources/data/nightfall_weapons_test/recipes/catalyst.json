@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ISI",
+    "SCS",
+    "ISI"
+  ],
+  "key": {
+    "I": {
+      "item": "nightfall_weapons_test:night_steel"
+    },
+    "S": {
+      "item": "nightfall_weapons_test:night_shard"
+    },
+    "C": {
+      "item": "nightfall_weapons_test:night_core"
+    }
+  },
+  "result": {
+    "item": "nightfall_weapons_test:catalyst",
+    "count": 1
+  }
+}

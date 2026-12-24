@@ -1,0 +1,1 @@
+GLB reimport PASS: 25 mesh objects; 2284 triangles; 1.0460 block length; six separate ray and gem groups; UVs on all meshes.

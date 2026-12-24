@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CIC"
+  ],
+  "key": {
+    "C": {
+      "item": "nightfall:black_silk"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "result": {
+    "item": "nightfall:commander_cap"
+  }
+}

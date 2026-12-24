@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.nightfall.regalia.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "CrimsonRenderMixin",
+    "PlayerModelMixin",
+    "CreativeSlotPacketMixin",
+    "MantleItemInHandLayerMixin",
+    "MantlePlayerItemInHandLayerMixin",
+    "MantleArmorVisibilityMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 0
+  },
+  "mixins": [
+    "PlayerMantleMixin",
+    "InventoryMenuMixin",
+    "OuterProtectionMixin",
+    "OuterMendingMixin"
+  ]
+}
